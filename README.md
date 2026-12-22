@@ -6,26 +6,13 @@
 
 ### 🛠 Tech Stack
 
-**Backend & Async:**
-![Python](https://shields.io)
-![FastAPI](https://shields.io)
-![SQLAlchemy](https://shields.io)
-![Alembic](https://shields.io)
-![Taskiq](https://shields.io)
+<p align="left">
+  <img src="https://skillicons.dev" alt="Tech Stack" />
+</p>
 
-**Databases, Brokers & Infrastructure:**
-![PostgreSQL](https://shields.io)
-![Redis](https://shields.io)
-![Docker](https://shields.io)
-![Nginx](https://shields.io)
-![GitHub Actions](https://shields.io)
-![Pytest](https://shields.io)
-
-**Integrations & Frontend:**
-![Telegram Bot API](https://shields.io)
-![Google Sheets API](https://shields.io)
-![React](https://shields.io)
-![TypeScript](https://shields.io)
+* **Backend & Async:** Python 3.12, FastAPI, SQLAlchemy 2.0 (async), Alembic, Taskiq, `httpx`, `tenacity`
+* **Databases & Infra:** PostgreSQL 16 (query optimization, `EXPLAIN ANALYZE`, composite indexes), Redis 7 (cache, Pub/Sub, broker), Docker / Docker Compose, Nginx, GitHub Actions, Pytest
+* **Integrations & Frontend:** Telegram Bot API, Google Sheets API, React, TypeScript, Tailwind CSS
 
 ---
 
