@@ -7,7 +7,7 @@
 ### 🛠 Tech Stack
 
 <p align="left">
-  <img src="[https://skillicons.dev](https://skillicons.dev /icons?i=python,fastapi,postgres,redis,docker,nginx,githubactions,react,ts,git
+  <img src="[https://skillicons.dev](https://skillicons.dev/icons?i=python,fastapi,postgres,redis,docker,nginx,githubactions,react,ts,git
 )" alt="Tech Stack" />
 </p>
 
