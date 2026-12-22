@@ -7,7 +7,8 @@
 ### 🛠 Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev" alt="Tech Stack" />
+  <img src="[https://skillicons.dev](https://skillicons.dev /icons?i=python,fastapi,postgres,redis,docker,nginx,githubactions,react,ts,git
+)" alt="Tech Stack" />
 </p>
 
 * **Backend & Async:** Python 3.12, FastAPI, SQLAlchemy 2.0 (async), Alembic, Taskiq, `httpx`, `tenacity`
@@ -18,13 +19,13 @@
 
 ### 🚀 Featured Projects
 
-* **[Dev-Hub — Microservices Engineering Portal](https://github.com)**
+* **[Dev-Hub — Microservices Engineering Portal](https://github.com/neinitil/dev-hub)**
   Unified portal with 3 independent async microservices behind an Nginx Reverse Proxy (configured with dynamic Docker DNS):
   * **Price Tracker:** Asynchronous price scraper (`httpx`, `tenacity`, `BeautifulSoup4`) with background workers and a cron scheduler (`Taskiq + Redis`).
   * **Link Shortener & Analytics:** URL shortener with Redis caching (`302` redirects without DB hits) and 7-day click analytics optimized on **300,000+ rows** via a composite B-Tree index in PostgreSQL (**2.5× speedup** verified by `EXPLAIN ANALYZE`).
   * **Realtime Board:** Live Kanban board powered by `FastAPI WebSockets` and `Redis Pub/Sub` for instant multi-tab synchronization.
 
-* **[Fullstack E-Commerce & Booking System](https://github.com)** & **[Buyer Cabinet](https://github.com)**
+* **[Fullstack E-Commerce & Booking System](https://github.com/neinitil/shop-fullstack)**
   End-to-end e-commerce and booking platform built with `FastAPI`, `PostgreSQL`, `Redis`, and `React` in Docker.
 
 * **Production Python Automation**
