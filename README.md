@@ -7,8 +7,7 @@
 ### 🛠 Tech Stack
 
 <p align="left">
-  <img src="[https://skillicons.dev](https://skillicons.dev/icons?i=python,fastapi,postgres,redis,docker,nginx,githubactions,react,ts,git
-)" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,redis,docker,nginx,githubactions,react,ts,git" alt="Tech Stack"/>
 </p>
 
 * **Backend & Async:** Python 3.12, FastAPI, SQLAlchemy 2.0 (async), Alembic, Taskiq, `httpx`, `tenacity`
